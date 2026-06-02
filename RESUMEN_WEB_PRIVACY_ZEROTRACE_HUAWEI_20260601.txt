@@ -1,0 +1,29 @@
+RESUMEN WEB PRIVACY ZEROTRACE HUAWEI 20260601
+
+Carpeta creada:
+/home/silntium/SILENTIUM/OPS_ANDROID/SNAPSHOTS/ZERO_TRACE_CLEANER/web_privacy_zerotrace_huawei_github_pages_20260601
+
+Archivos creados:
+- index.html
+- privacy-policy.html
+- assets/style.css
+- README_GITHUB_PAGES_PUBLICACION.txt
+- RESUMEN_WEB_PRIVACY_ZEROTRACE_HUAWEI_20260601.txt
+
+Finalidad:
+Mini web estática para publicar en GitHub Pages y obtener una URL pública de política de privacidad para Huawei AppGallery Connect.
+
+Seguridad:
+- No toca app.
+- No usa cookies.
+- No usa analytics.
+- No usa scripts externos.
+- No usa recursos externos.
+- No modifica imágenes.
+- No compila ni instala.
+
+Pendientes:
+- Email soporte real.
+- Contacto/desarrollador real.
+- Fecha efectiva.
+- URL final GitHub Pages.
